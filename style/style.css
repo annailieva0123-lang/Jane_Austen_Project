@@ -49,7 +49,7 @@ width: 100%;
 box-sizing: border-box;
 padding: 15px 30px;
 font-size: 20px;
-background-color:#987D91;;
+background-color:#987D91;
 border-bottom: 1px solid #A89572;
 z-index: 1000;
 
@@ -70,7 +70,7 @@ nav a:visited {
 }
 
 nav a:hover {
-    color: #A89572;
+    color:#336e50;
 }
 h1{
     color:  rgba(27, 101, 40, 0.867);
@@ -201,6 +201,63 @@ p{
     }
     #links { margin-top: 60px; 
     margin-bottom: 60px;}
+.table-layout{
+    padding-top: 150px;
+   
+}
+table{
+padding: 20px;
+color: #3f3a30;
+border-collapse: separate;
+border-spacing: 12px 15px;
+
+ 
+}
+th{
+font-size: 20px;
+color: #e9eeea;
+background-color: #987D91;
+border: 1px solid #a58a57;
+letter-spacing: 1px;
+padding:6px;
+   
+}
+td{
+    padding: 20px;
+    font-size: 16px;
+    font-family:georgia;
+    line-height: 1.7;
+    text-align: justify;
+     border: 8px  #eddfe8;
+     background: #fbf7ee;
+     border-radius: 4px;
+  
+
+
+}
+  .table-title {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;
+    padding: 3px;
+    background-color: #987D91;
+    color: #e9eeea;
+    letter-spacing: 1px;
+    border: 1px solid #a58a57;
+}
+
+#books tr:hover td {
+    background-color: #eadce6;
+    cursor:pointer;
+      transition: background-color 0.3s ease;
+}
+caption {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: #987D91;
+    padding-bottom: 25px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
 
 
 /* ГЛАВНЫЙ БАННЕР JANE AUSTEN */
@@ -334,16 +391,18 @@ p{
 }
 
 #list th {
-    background-color: #657C68;
+    background-color: #987D91;
     color: #f7f1e5;
     padding: 16px;
     font-weight: normal;
     letter-spacing: 1px;
+    text-align: left;
 }
 
 #list td {
     padding: 14px 20px;
     border-bottom: 1px solid #d8cbb5;
+    text-align: left;
 }
 
 #list td:first-child {
@@ -351,11 +410,14 @@ p{
 }
 
 #list td:last-child {
-    text-align: center;
+    text-align: left;
 }
 
-#list tr:hover {
-    background-color: #eee5d5;
+#list tr:hover td {
+    background-color: #dbcad6;
+    cursor: pointer;
+      transition: background-color 0.3s ease;
+
 }
 
 .works-layout {
