@@ -243,6 +243,10 @@ td{
     color: #e9eeea;
     letter-spacing: 1px;
     border: 1px solid #a58a57;
+      writing-mode: vertical-rl;
+       transform: rotate(180deg);
+  letter-spacing: 9px;
+
 }
 
 #books tr:hover td {
