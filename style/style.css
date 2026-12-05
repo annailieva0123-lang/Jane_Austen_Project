@@ -430,18 +430,23 @@ caption {
   gap: 0px;
   align-items: center;
   margin: 10px;
+   
 
 }
 
 .works-table {
   grid-column: 1 / -1;
 margin-top: 490px;
+ border-style:outset;
+  box-shadow: 0 3px 12px rgba(40, 61, 50, 0.08);
 }
+
 
 #list .works-table table {
   width: 100%;
   margin: 0 auto;
   font-size: 16px;
+
 }
 
 .works-photo img {
@@ -750,3 +755,210 @@ footer p {
 .allura { font-family: 'Allura', cursive; }
 .great-vibes { font-family: 'Great Vibes', cursive; }
 .corsiva { font-family: 'Monotype Corsiva', cursive; }
+/* =================================
+   MOBILE VERSION — PHONE
+================================= */
+
+@media (max-width: 700px) {
+
+    /* 1. GENERAL LAYOUT */
+    section {
+        padding: 20px 15px;
+    }
+
+    /* 2. HEADER */
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 10px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    /* 3. HERO BANNER */
+    .hero-slider {
+        margin-bottom: 30px;
+    }
+
+    .background {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 4. BOOK CAROUSEL */
+    .book-carousel {
+        top: 85%;
+        width: 100%;
+    }
+
+    .book-cover {
+        width: 110px;
+        height: 150px;
+    }
+
+    .book-cover.center {
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    .book-cover.left {
+        transform: translate(-120%, -50%) scale(0.7);
+    }
+
+    .book-cover.right {
+        transform: translate(20%, -50%) scale(0.7);
+    }
+
+    /* 5. ABOUT JANE */
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .portrait-box {
+        grid-row: 1;
+    }
+
+    .jane-austen {
+        width: 160px;
+        height: 240px;
+    }
+
+    .signature {
+        width: 160px;
+    }
+
+    .about-left,
+    .about-right {
+        text-align: left;
+    }
+
+    /* 6. FILM AND TELEVISION */
+    .film-text {
+        margin: 60px auto;
+    }
+
+    .film-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .film {
+        width: 130px;
+        height: auto;
+        margin: 10px;
+    }
+
+    /* 7. HONOURS / BOOKS */
+    #books {
+        margin: 60px auto;
+    }
+
+    .statue {
+        width: 120px;
+        height: 200px;
+        margin: 10px;
+    }
+
+    /* 8. QUOTES AND WORKS */
+    .works-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin: 0;
+    }
+
+    .works-first-row,
+    .works-second-row {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transform: none;
+        width: 100%;
+    }
+
+    .works-photo img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .works-photo2 {
+        margin-top: 0;
+    }
+
+    .works-table {
+        margin-top: 20px;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    /* 9. DECORATIVE QUOTE */
+    .q-decoration-image {
+        display: block;
+        width: 100%;
+        margin: 40px auto;
+    }
+
+    .quote-image2 {
+        width: 100%;
+    }
+
+    .quote-decoration {
+        margin-top: -20px;
+    }
+
+    .quote-decoration .quote-box {
+        width: 90%;
+        padding: 15px;
+        transform: none;
+    }
+
+    .quote-box blockquote {
+        font-size: 15px;
+    }
+
+    /* 10. OTHER WORKS */
+    .other-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .other-photo2 {
+        transform: none;
+    }
+
+    .other-photo img,
+    .other-photo2 img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    #links h2 {
+        margin-top: 60px;
+    }
+
+    #links ul {
+        width: 100%;
+    }
+
+    #links a {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        padding: 15px;
+    }
+
+}
