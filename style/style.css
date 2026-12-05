@@ -962,3 +962,119 @@ footer p {
     }
 
 }
+/* =================================
+   MOBILE HERO — PHONE VERSION
+================================= */
+
+@media (max-width: 700px) {
+
+    /* HEADER */
+    body {
+        padding-top: 0;
+    }
+
+    header {
+        position: relative;
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px 5px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    /* MAIN PHOTO — FULL SCREEN */
+
+    .hero-slider {
+        position: relative;
+        width: 100%;
+        height: calc(100svh - 100px);
+        min-height: 500px;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+    }
+
+    /* SLIDE TEXT */
+
+    .slide-content {
+        top: 55%;
+        left: 5%;
+        transform: translateY(-50%);
+    }
+
+    .slide-content h1 {
+        font-size: 28px;
+    }
+
+    .slide-content p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .slide-content span {
+        font-size: 14px;
+    }
+
+    /* BOOK CAROUSEL — TOP OF PHOTO */
+
+    .book-carousel {
+        position: absolute;
+        top: 18%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100%;
+        height: 150px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        z-index: 10;
+    }
+
+    .book-cover {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 95px;
+        height: 130px;
+        object-fit: contain;
+        transition: all 1s ease-in-out;
+    }
+
+    .book-cover.center {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 1;
+        z-index: 3;
+    }
+
+    .book-cover.left {
+        transform: translate(-130%, -50%) scale(0.8);
+        opacity: 0.85;
+        z-index: 2;
+    }
+
+    .book-cover.right {
+        transform: translate(30%, -50%) scale(0.8);
+        opacity: 0.85;
+        z-index: 2;
+    }
+
+}
